@@ -1,0 +1,3 @@
+.lakebed/
+.lakebed-dev/
+.env.lakebed.server
